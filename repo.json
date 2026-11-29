@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-sound-menu/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-menu/",
-  "status": "planned"
+  "status": "ready"
 }
